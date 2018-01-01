@@ -2,4 +2,4 @@
 
 ### This project site, wiki contains several main pages that gives information about our project.
 ### ours project documents:
-- project idea
+- [project idea](https://github.com/elitehadaroz/Rescue-Drone/wiki/About-the-project)
