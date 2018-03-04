@@ -1,5 +1,5 @@
 # Welcome to the Rescue-Drone wiki!
-<img src="http://www.interload.co.il/upload/7749874.png">
+<img src="http://www.up2me.co.il/images/83577883.png">
 
 ### The project site, wiki contains several main pages that gives information about our project,
 ### ours project documents:
