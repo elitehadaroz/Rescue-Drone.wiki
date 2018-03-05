@@ -1,7 +1,7 @@
 # SDS - Software Design Specification
 
-## System Structure0
-###<a href="https://ibb.co/gdsArQ"><img src="http://www.interload.co.il/upload/259142.jpg" alt="use_case" border="0"></a>
+## System Structure
+<c href="https://ibb.co/gdsArQ"><img src="http://www.interload.co.il/upload/259142.jpg" alt="use_case" border="0"></c>
 
 ## UML Diagrams
 - use-case
