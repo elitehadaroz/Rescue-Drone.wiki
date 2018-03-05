@@ -11,3 +11,5 @@
 
 - Sequence Diagram
 <img src="http://www.interload.co.il/upload/8465432.jpg" width="800">
+
+## Risk Management
