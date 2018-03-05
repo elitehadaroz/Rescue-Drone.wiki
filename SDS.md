@@ -1,7 +1,8 @@
 # SDS - Software Design Specification
 
 ## System Structure
-![system structore](http://www.interload.co.il/upload/259142.jpg)
+<img src="http://www.interload.co.il/upload/259142.jpg" width="48">
+
 
 
 ## UML Diagrams
