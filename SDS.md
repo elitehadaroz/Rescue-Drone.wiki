@@ -13,3 +13,12 @@
 <img src="http://www.interload.co.il/upload/8465432.jpg" width="800">
 
 ## Risk Management
+| | Risk   | Severity   | Response  |
+|-|:------:|:----------:|----------:|
+|1|writing in a new language| medium| independent learning|
+|2|lack of knowledge in working with
+image processing| high | independent learning before
+starting the project,
+use help of the instructor, the lecturers
+And students who have
+Knowledge and using the Internet|
