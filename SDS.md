@@ -16,5 +16,4 @@
 | | Risk   | Severity   | Response  |
 |-|:------:|:----------:|----------:|
 |1|writing in a new language| medium| independent learning|
-|2|lack of knowledge in working with
-image processing| high | independent learning before starting the project, use help of the instructor, the lecturers and students who have knowledge and using the Internet|
+|2|lack of knowledge in working with image processing| high | independent learning before starting the project, use help of the instructor, the lecturers and students who have knowledge and using the Internet|
