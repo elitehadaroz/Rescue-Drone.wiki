@@ -1,7 +1,7 @@
 # SDS - Software Design Specification
 
 ## System Structure
-<img src="http://www.interload.co.il/upload/259142.jpg" width="800">
+<img src="http://www.interload.co.il/upload/259142.jpg" width="500">
 
 
 
